@@ -5,7 +5,7 @@ before results exist. Feeds report §6 and §7; canvas field 9.
 
 | Date | Step | Decision | Alternatives considered | Reason | Who |
 |---|---|---|---|---|---|
-| `<DATE>` | 3 | Columns not used as features: blank cells of the interaction table, `xgb_score` of `RBPbase.csv` | use `xgb_score` as a feature | it is another model's confidence score, computed before deposit; it would mix model output into the inputs | `<who>` |
+| `<DATE>` | 3 | Columns not used as features: blank cells of the interaction table, `xgb_score` of `RBPbase.csv` | use `xgb_score` as a feature | it is another model's confidence score, computed before deposit; it would mix model output into the inputs | `test` |
 | `<DATE>` | 4 | Analysis set = the 10,006 pairs whose strain has K-locus data and whose phage has a genome | keep all 12,970 tested pairs and impute features | a pair with no features on one side cannot be scored at all | `<who>` |
 | `<DATE>` | 4 | Block membership derived from the number of tests per strain (86 = A, 46 = B) | treat the data as one batch | the blocks were deposited merged; the split is clean and recoverable, and block correlates with the positive rate | `<who>` |
 | `<DATE>` | 5 | Capsule type approximated by locus-similarity groups at `<threshold>` | KL-type from Kaptive; assembly-based quality rule | there is no KL-type column and no Kaptive output in the package, so neither is computable here | `<who>` |
