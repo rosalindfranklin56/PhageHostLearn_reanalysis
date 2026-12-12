@@ -1,4 +1,8 @@
-# BI27 Project 2: Does a phage–host model predict which phages lyse a given *Klebsiella pneumoniae* strain?
+# PhageHostLearn re-analysis
+
+**BI27 Project 2 — Experimental Design and Data Reproducibility.** A design and
+re-analysis of Boeckaerts et al. (2024), the PhageHostLearn system for predicting
+*Klebsiella* phage–host specificity at the strain level.
 
 <!-- TEAM: rewrite the prose of this README in your own words before hand-in.
      Replace every <...> placeholder. Keep the numbers: they are counted from the package. -->

@@ -1,0 +1,10 @@
+step,name,type,rule,pairs_before,pairs_after,pairs_lost,positives_before,positives_after,who_was_lost_and_why
+1,Read the interaction table,START,"One row per strain, one column per phage; a cell is 1.0, 0.0 or blank",28380,28380,0,465,465,"Nothing. 215 strains x 132 phages = 28,380 cells"
+2,Keep only tested pairs,FILTER,A blank cell is not a measurement and cannot be a label,28380,12970,15410,465,465,"15,410 pairs were never tested. The blocked design decided what was tested, so these are missing not at random"
+3,"Join: keep strains with K-locus data and phages with a genome",JOIN,"A pair needs both sides to have features: strain in strains_with_capsule_data.csv (200) and phage in phages_with_genome.csv (105)",12970,10006,2964,465,333,"2,964 tested pairs carrying 132 positives. The three causes are mutually exclusive and are listed in steps 3a-3c"
+3a,Cause: strain has no K-locus data,BREAKDOWN,Strain missing from the 200; its phage does have a genome,0,0,885,0,0,"885 pairs with 61 positives, on 15 strains, all in block A"
+3b,Cause: phage has no genome,BREAKDOWN,Phage missing from the 105; its strain does have K-locus data,0,0,1674,0,0,"1,674 pairs with 60 positives, on 27 phages, all in block A"
+3c,Cause: both sides missing,BREAKDOWN,Strain not in the 200 and phage not in the 105,0,0,405,0,0,"405 pairs with 11 positives. 885 + 1,674 + 405 = 2,964 and 61 + 60 + 11 = 132"
+4,Check: matches the published training set,CHECK,The paper reports 10006 spot tests and 333 confirmed interactions (3.33%),10006,10006,0,333,333,"Nothing. Our hand count equals the published training set exactly"
+5,Check: the two blocks sum,CHECK,Block A 3658 pairs 180 positives; block B 6348 pairs 153 positives,10006,10006,0,333,333,"Nothing. 3,658 + 6,348 = 10,006 and 180 + 153 = 333"
+6,Note: units that can never be scored,CHECK,A strain or a phage with no positive cannot appear in any hit ratio,10006,10006,0,333,333,"69 of 200 strains and 12 of 105 phages have no positive. The hit-ratio denominator is 131 strains, not 200"

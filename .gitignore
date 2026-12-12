@@ -1,0 +1,4 @@
+# nothing to ignore yet; keep the data files tracked on purpose
+*.pyc
+__pycache__/
+.DS_Store
