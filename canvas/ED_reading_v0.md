@@ -6,7 +6,7 @@
 
 ### Klebsiella pneumoniae Phage Prediction, team 2
 
-Yaroslav-2002
+Yaroslav-2002, rosalindfranklin56, darynaponomarenko26
 
 12/12/2026
 
