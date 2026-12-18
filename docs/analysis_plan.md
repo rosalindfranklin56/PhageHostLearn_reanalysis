@@ -93,6 +93,3 @@ at 100%, 95%, 90% and 85% identity. If the ordering of model and baselines
 changes with the threshold, the conclusion belongs to the threshold and not to
 the method. This is the check we report; `docs/reanalysis_rationale.md` section 2
 already shows the ordering does change between 100% and 90%.
-
-`<TEAM: if you want a second check, the natural one is leaving block B's unique
-phages out of block A's training set. Write it here or delete this note.>`
