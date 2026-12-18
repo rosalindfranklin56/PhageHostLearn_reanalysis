@@ -38,10 +38,29 @@ processing; derived = computed from other files.
 
 ## FAIR, one sentence per letter
 
-`<TEAM: write these four. Evidence you already have: Findable — DOI with a
-version and a date. Accessible — open download, no registration. Interoperable —
-plain CSV, JSON and FASTA, but an unlabelled matrix and no column dictionary.
-Reusable — CC BY 4.0, yet the files the code needs are absent, so the published
-analysis cannot be re-run from the deposit alone. Also: no data describe people,
-although the 28 clinical isolates come from hospital samples, so the isolate
-metadata is the one place to check.>`
+**Findable.** Strong: the data carry a DOI (10.5281/zenodo.11061100) that is
+versioned and dated, so the exact snapshot we used — v2, published 24 April 2024
+— can be cited and retrieved unambiguously, and the paper links to it directly.
+
+**Accessible.** Strong: the whole 356.9 MB record downloads over plain HTTP with
+no registration, no request form and no embargo, and every file opens without
+proprietary software.
+
+**Interoperable.** Mixed: the formats themselves are open and standard (CSV, JSON,
+FASTA), but the semantics are missing — `all_loci_score_matrix.txt` is a 200 × 200
+grid of numbers with no row or column labels, no file carries a data dictionary,
+and nothing states that the loci embeddings are already averaged per strain, so
+each of these had to be inferred from the authors' code rather than from the
+deposit.
+
+**Reusable.** Weak where it matters most: the licence is CC BY 4.0, which permits
+reuse with attribution, but the deposit is incomplete for its own stated purpose —
+`serotypesValencia.csv`, the two per-block interaction spreadsheets and the raw
+Kaptive output are all read by the published code and none were deposited, so the
+published analysis cannot be re-run from this record alone.
+
+**On personal data.** No file in the deposit describes a person: there are no
+patient identifiers, no sample dates and no clinical metadata, only strain and
+phage identifiers. The 28 clinical isolates of the in vitro validation originate
+from hospital samples, so isolate provenance would be the one place to check, and
+the deposit carries none of it.metadata is the one place to check.>`
