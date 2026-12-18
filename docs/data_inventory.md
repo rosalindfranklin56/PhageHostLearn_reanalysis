@@ -2,7 +2,7 @@
 
 One row per file. **Source:** Zenodo record 11061100, version v2, published
 24 April 2024, DOI 10.5281/zenodo.11061100, licence CC BY 4.0. Course package
-frozen `<DATE>`. Feeds report §6.
+frozen `19 December 2026`. Feeds report §6.
 
 **Level:** primary = instrument output; processed = after the authors' own
 processing; derived = computed from other files.
