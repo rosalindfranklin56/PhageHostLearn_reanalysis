@@ -1,8 +1,7 @@
 # Quality rule (Step 5)
 
 **Rule fixed on `<DATE>`, before any result was looked at.** Feeds report §6;
-canvas fields 8 and 9. `<TEAM: the date is the point of this file. Fill it in and
-do not change it afterwards.>`
+canvas fields 8 and 9. 
 
 ## 1. The constraint that shapes this rule
 
@@ -40,8 +39,7 @@ capsule type. The row order of the unlabelled matrix is the key order of
 
 The paper counts 89 KL-types with 45 singletons. The 90% threshold gives 92
 groups with 57 singletons, which is the closest match and is the evidence that
-the proxy is usable. `<TEAM: say in one sentence which threshold you fix and
-why.>`
+the proxy is usable.
 
 ## 4. The tiers
 
