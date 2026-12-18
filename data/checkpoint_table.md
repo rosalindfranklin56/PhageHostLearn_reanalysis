@@ -68,4 +68,4 @@ assumption we had to verify elsewhere.
 
 **A third of the strains can never be scored.** 69 of the 200 have no confirmed
 interaction at all, so any ranking metric has a denominator of 131, not 200.
-positive at all and can never be scored.>`
+positive at all and can never be scored.
