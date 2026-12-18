@@ -50,4 +50,8 @@ That is why a train-on-A / test-on-B comparison measures "another collection",
 not "another strain" — it is the strongest external test available here, and
 also the least specific about what causes the drop.
 
-`<TEAM: add one or two sentences on what you conclude, in your own words.>`
+We therefore treat the block structure as a boundary on what this dataset can
+answer rather than as a variable to adjust for: with strains, phages and
+laboratory run confounded, no amount of modelling separates them. What survives
+the confounding is a lower bound — the cross-collection drop is real, and any
+claim that the model transfers to a new collection has to clear it.
