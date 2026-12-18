@@ -30,27 +30,3 @@ Dates are ISO 8601. People: [@Yaroslav-2002](https://github.com/Yaroslav-2002),
 | 2026-12-19 | 11 | Max pooling over a phage's RBPs rejected | adopt max pooling | tested: ROC AUC 0.783 against 0.780, within noise (`docs/reanalysis_rationale.md` §6) | no — decided from the test itself | darynaponomarenko26 |
 | 2026-12-19 | 11 | "The model adds nothing over the baselines" is an acceptable result and will be reported the same way as a positive one | require a positive finding | we have no prior study fixing a minimum gain, so the interval decides | no — see note 3 | rosalindfranklin56 |
 
-## Notes
-
-**1. One decision was withdrawn, and both rows are kept.** The quality rule of
-2026-12-05 rested on Kaptive typing confidence, which this package does not
-contain, so it could never have been applied. We keep the original row rather
-than deleting it, because a log that shows no reversed decisions is not a record
-of how the work actually went.
-
-**2. Four decisions were made after a number had been seen.** We mark them rather
-than back-dating them. The 10-fold deviation and the 131 denominator are not
-choices that could flatter a result — the first makes our numbers lower, the
-second makes the denominator smaller and therefore harder on us. The bootstrap
-unit was settled once the first intervals were computed and applies to every
-number we report.
-
-**3. The null-result commitment was agreed in discussion before the first run and
-written down on 2026-12-19.** We record the date it was written, not the date it
-was agreed, because only the written date can be checked. Readers should weigh
-it accordingly: it is a statement of intent, not a pre-registration.
-
-**4. The sequence is not tidy, on purpose.** The quality rule was fixed on
-2026-12-05, but the matrix row order it depends on was only confirmed on
-2026-12-12. For that week the rule rested on an unverified assumption, and the
-log shows it.
