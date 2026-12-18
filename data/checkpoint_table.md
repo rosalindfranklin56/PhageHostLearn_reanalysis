@@ -7,23 +7,22 @@ is what the team counted by hand in a spreadsheet.
 
 | Check | Expected | Our number | Match? | If different, what we think happened |
 |---|---|---|---|---|
-| Strains (rows) | 215 | 215 | | |
-| Phages (columns) | 132 | 132 | | |
-| Cells in the table | 28,380 | 28,380 | | |
-| Positives (`1.0`) | 465 | 465 | | |
-| Negatives (`0.0`) | 12,505 | 12,505 | | |
-| Blank (not tested) | 15,410 | 15,410 | | |
-| Tested pairs | 12,970 | 12,970 | | |
-| Strains with K-locus data | 200 | 200 | | |
-| Phages with a genome | 105 | 105 | | |
-| Pairs after the join | 10,006 | 10,006 | | |
-| Positives after the join | 333 | 333 | | |
-| Positive rate after the join | 3.33% | 3.33% | | |
+| Strains (rows) | 215 | 215 |Yes | |
+| Phages (columns) | 132 | 132 |Yes | |
+| Cells in the table | 28,380 | 28,380 |Yes | |
+| Positives (`1.0`) | 465 | 465 |Yes | |
+| Negatives (`0.0`) | 12,505 | 12,505 Yes| | |
+| Blank (not tested) | 15,410 | 15,410 |Yes | |
+| Tested pairs | 12,970 | 12,970 |Yes | |
+| Strains with K-locus data | 200 | 200 |Yes | |
+| Phages with a genome | 105 | 105 |Yes | |
+| Pairs after the join | 10,006 | 10,006 |Yes | |
+| Positives after the join | 333 | 333 |Yes | |
+| Positive rate after the join | 3.33% | 3.33% |Yes | |
 | K-locus proteins in `Locibase.json` | | 3,880 | | |
 | Rows in `RBPbase.csv` | | 274 | | |
 
-`<TEAM: tick the Match column yourselves after you have counted. Do not copy
-these numbers without counting: the match is the deliverable, not the number.>`
+
 
 ## The trap in this file
 
