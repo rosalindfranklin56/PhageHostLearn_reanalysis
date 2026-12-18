@@ -11,7 +11,7 @@ is what the team counted by hand in a spreadsheet.
 | Phages (columns) | 132 | 132 |Yes | |
 | Cells in the table | 28,380 | 28,380 |Yes | |
 | Positives (`1.0`) | 465 | 465 |Yes | |
-| Negatives (`0.0`) | 12,505 | 12,505 Yes| | |
+| Negatives (`0.0`) | 12,505 | 12,505 |Yes | |
 | Blank (not tested) | 15,410 | 15,410 |Yes | |
 | Tested pairs | 12,970 | 12,970 |Yes | |
 | Strains with K-locus data | 200 | 200 |Yes | |
