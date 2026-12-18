@@ -35,11 +35,57 @@ the deposited matrix stays the analysis input and any difference is reported.
 | 2 | Concatenate features | Y | — | 1,280 + 1,280 → 2,560 | — | host first, then phage (verified) | 2,560 columns |
 | 3 | Locus grouping | Y | `all_loci_score_matrix.txt` | similarity → group ids | groups and singletons per threshold | decides the quality tier and the split | thresholds and counts in `docs/quality_rule.md` |
 
-## How we would run it, and how versions are recorded
+### How we would run it, and how versions are recorded
 
-`<TEAM: answer the template's three questions here. (1) Step by step, in Galaxy,
-or through a workflow manager — the course offers phage-assembly-nf and
-nf-core/bacass — and why. (2) How you record software versions: a container, or
-the pipeline's own version report. (3) Which step assigns the quality tier and
-where a unit can be lost — Route C step 1 loses units, Route B step 3 assigns the
-tier.>`
+**First, what we are actually running.** Routes A and B were executed by the
+authors before the data reached us, so we re-run nothing upstream. Our pipeline
+work is of two kinds: verifying the deposited files against the pass rules above,
+and performing the join in Route C ourselves, in a spreadsheet. The answers below
+therefore describe how we would run the pipeline if we generated the data, which
+is what the template asks.
+
+**1. Through a workflow manager, not step by step and not in Galaxy.**
+Routes A and B are the same handful of steps repeated over 105 phage genomes and
+200 bacterial genomes — a loop, not a one-off. A manager (nf-core/bacass for the
+bacterial assemblies, phage-assembly-nf for the phages) resumes without redoing
+finished work, writes its own record of what ran, and moves to another machine
+unchanged, which is exactly what the cross-team rerun requires.
+
+Galaxy would be defensible for a single teaching run: it keeps a visible history
+and needs no command line. We reject it here because the record then lives inside
+one Galaxy instance rather than in our repository, and because 305 genomes is
+tedious through a GUI. We reject step-by-step execution outright: it is the only
+option where capturing a version depends on somebody remembering to write it down.
+
+**2. Both a container and the pipeline's own version report, with different jobs.**
+The container — one image, or a conda lock file, with its digest recorded —
+defines what *can* run, and is what makes the rerun reproducible. The pipeline's
+version report (nf-core writes `software_versions.yml`, surfaced in MultiQC)
+records what *did* run, and is the evidence. The first is an input, the second is
+an output, and we commit both next to the results under the `report-v1` tag.
+
+Two things we would record that a version report alone misses: the **Kaptive
+reference database version**, because a typing call depends on the database and
+not only on the tool, and the **random seeds** for every split and bootstrap.
+
+For the work we actually do, there is no pipeline to report versions: we record
+the tool versions as stated in the reference paper (table above), note that we
+could not verify them against the deposit, and record the date the data package
+was frozen and the spreadsheet application used for the counts.
+
+**3. Where the quality tier is assigned, and where units are lost.**
+The tier is assigned on the host side, at Route B step 3, as soon as the K-locus
+proteins exist: the tier is computed from locus similarity between strains, so it
+cannot be assigned before those proteins are available, and nothing downstream
+changes it.
+
+Units are lost at **Route C step 1, the join**, and only there: 2,964 tested pairs
+carrying 132 confirmed interactions, broken down by cause in `results/funnel.csv`
+(885 pairs where the strain has no K-locus data, 1,674 where the phage has no
+genome, 405 where both are missing). Nothing after the join drops a row.
+
+Units were also lost upstream, before the deposit, and we can only see them as
+absences: a phage whose genome was never assembled produces no RBP entry, and a
+strain whose K-locus could not be typed produces no `Locibase` entry. Fifteen
+strains and twenty-seven phages are in that state, and all of them belong to
+block A.
