@@ -36,5 +36,5 @@ of each script point at a local download and must be edited.
   hours per threshold. The 10-fold version keeps the rule that no relatives cross
   the split and trains on slightly less data, so its numbers are a little
   conservative.
-- **Single-linkage grouping instead of the authors' greedy pass.** Stricter, so
+- **Single-linkage grouping instead of the authors' pass.** Stricter, so
   it yields fewer and larger groups. See `docs/upstream_code_findings.md`.
