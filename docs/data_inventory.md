@@ -61,6 +61,5 @@ published analysis cannot be re-run from this record alone.
 
 **On personal data.** No file in the deposit describes a person: there are no
 patient identifiers, no sample dates and no clinical metadata, only strain and
-phage identifiers. The 28 clinical isolates of the in vitro validation originate
-from hospital samples, so isolate provenance would be the one place to check, and
-the deposit carries none of it.metadata is the one place to check.>`
+phage identifiers. The 28 clinical isolates of the in vitro validation originatefrom hospital samples, so isolate provenance would be the one place to check, and
+the deposit carries none of it.metadata is the one place to check.
