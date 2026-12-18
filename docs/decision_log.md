@@ -18,5 +18,3 @@ before results exist. Feeds report §6 and §7; canvas field 9.
 | `19.12.2026` | 11 | Max pooling over a phage's RBPs rejected | adopt max pooling | tested: ROC AUC 0.783 against 0.780, within noise (`docs/reanalysis_rationale.md` §6) | `darynaponomarenko26` |
 | `19.12.2026` | 11 | "The model adds nothing over the baselines" is an acceptable result and will be reported the same way as a positive one | require a positive finding | we have no prior study fixing a minimum gain, so the interval decides | `rosalindfranklin56` |
 
-`<TEAM: fill in the dates and names. A row with no date is worth nothing - the
-whole point of this file is that the decision came before the result.>`
