@@ -1,8 +1,6 @@
 # Canvas
 
 `ED_reading_v0.md` — the design canvas exactly as it was handed to us.
-**Never edited.** `<TEAM: paste the content of
-Project2_Phage_susceptibility_CANVAS_v0.docx here unchanged.>`
 
 `ED_reading_v1.md` — our version. Ten fields. Later versions are added as
 `v2`, `v3`, so the history stays visible.
