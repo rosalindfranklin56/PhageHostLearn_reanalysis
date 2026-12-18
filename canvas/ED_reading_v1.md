@@ -9,7 +9,6 @@
 | **Reference study** | Boeckaerts et al., *Nature Communications* 15:4355 (2024) — PhageHostLearn |
 | **Data** | Zenodo 11061100 v2, published 24 April 2024, CC BY 4.0 |
 
-`<TEAM: add who owned which fields before hand-in.>`
 
 Numbers marked **confirmed** were counted by the team in a spreadsheet from the
 course data package. v0 asked for them to be confirmed after the data search;
