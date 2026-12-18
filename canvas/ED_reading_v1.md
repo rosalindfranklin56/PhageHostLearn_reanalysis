@@ -1,7 +1,5 @@
 # Experimental design canvas — v1
 
-**TEAM-REVISED (v1) / TEN FIELDS / revised from the instructor-written starter v0**
-
 | | |
 |---|---|
 | **Name(s) / group** | Group 2 — [@Yaroslav-2002](https://github.com/Yaroslav-2002), [@rosalindfranklin56](https://github.com/rosalindfranklin56), [@darynaponomarenko26](https://github.com/darynaponomarenko26) |
