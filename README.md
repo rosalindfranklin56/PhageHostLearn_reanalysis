@@ -196,10 +196,24 @@ both; it is now documented in `docs/upstream_code_findings.md`.
 
 ## Hand-in
 
-Tag: `report-v1` (work guide, section 7).
+final_report.md in report/ and canvas.md in canvas/.
 
 ## Licence and attribution
 
-Our own documents: `<choose, e.g. CC BY 4.0>`. The data in `data/` are from
-Zenodo record 11061100 under CC BY 4.0 — cite Boeckaerts et al. (2024) and the
-record DOI. The authors' code is under the licence in their repository.
+**Our own work.** The documents in `docs/`, `canvas/`, `results/` and `report/`
+are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The scripts in `ai_assisted/` are released under the MIT licence. See `LICENSE`
+and `LICENSE-MIT`.
+
+**The data in `data/`** are not ours to license. They come from Zenodo record
+[10.5281/zenodo.11061100](https://doi.org/10.5281/zenodo.11061100) under CC BY 4.0
+and remain under it. Anyone reusing them must cite Boeckaerts et al. (2024) and
+the record DOI:
+
+> Boeckaerts D, Stock M, Ferriol-González C, Oteo-Iglesias J, Sanjuán R,
+> Domingo-Calap P, De Baets B, Briers Y. Prediction of *Klebsiella* phage-host
+> specificity at the strain level. *Nature Communications* 15:4355 (2024).
+> doi:10.1038/s41467-024-48675-6 · Data: doi:10.5281/zenodo.11061100
+
+**The authors' code**, read but not redistributed here, is under the licence
+stated in [their repository](https://github.com/dimiboeckaerts/PhageHostLearn).
