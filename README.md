@@ -4,9 +4,6 @@
 re-analysis of Boeckaerts et al. (2024), the PhageHostLearn system for predicting
 *Klebsiella* phage–host specificity at the strain level.
 
-<!-- TEAM: rewrite the prose of this README in your own words before hand-in.
-     Replace every <...> placeholder. Keep the numbers: they are counted from the package. -->
-
 ## Question
 
 The reference study builds a machine-learning system (PhageHostLearn) that ranks
@@ -32,7 +29,7 @@ Two external sources, both public.
 DOI [10.5281/zenodo.11061100](https://doi.org/10.5281/zenodo.11061100),
 licence CC BY 4.0 (attribution required), 356.9 MB in 10 files.
 
-Our `data/` folder holds the course data package (frozen `<DATE>`), which is a
+Our `data/` folder holds the course data package (frozen `19.12.2026`), which is a
 subset of that record plus three derived index files. Its own documentation is
 `data/README.txt` and `data/MANIFEST_md5.txt`, both unchanged from the package.
 
@@ -69,9 +66,9 @@ Zenodo record.
 
 | Name | GitHub username | Main responsibility |
 |---|---|---|
-| `<Name>` | `<@user>` | `<canvas fields …; steps …>` |
-| `<Name>` | `<@user>` | `<…>` |
-| `<Name>` | `<@user>` | `<…>` |
+| `Olha Vlasiuk` | `@rosalindfranklin56` | `Data audit and the join: steps 2–4, the funnel and the two blocks. Quality rule, step 5. Repository, README and AI declaration. Canvas fields 3, 5, 6, 9` |
+| `Yaroslav Turchenko` | `<@Yaroslav-2002` | `Upstream code review and what it settled, step 3. Similarity threshold and grouping, step 5. Analysis plan, baselines and splits, steps 8–10. Canvas fields 4, 7, 8` |
+| `Daryna Pomonarenko` | `<@darynaponomarenko26` | `Feature definitions and label handling, steps 3–4. Precision, recall and intervals, step 9. Pooling and sensitivity checks, step 11. Canvas fields 2, 7, 10` |
 
 ## Repository structure
 
