@@ -1,4 +1,4 @@
-# Does the model know the bacterium? A design audit of strain-level phage–host prediction
+# Final report
 
 **BI27 · Experimental Design and Data Reproducibility · Project 2 · Group 2**
 
